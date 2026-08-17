@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Madam Ji Maaf Kar Dijiye 🥺</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  min-height:100vh;display:flex;justify-content:center;align-items:center;
+  padding:22px;font-family:system-ui,-apple-system,Segoe UI,sans-serif;
+  background:linear-gradient(135deg,#ffe7ef,#eee5ff);color:#30233d;overflow:hidden
+}
+.bg span{position:fixed;bottom:-40px;font-size:24px;animation:up 8s linear infinite;opacity:.7}
+.bg span:nth-child(1){left:8%;animation-delay:0s}.bg span:nth-child(2){left:28%;animation-delay:2s}
+.bg span:nth-child(3){left:52%;animation-delay:4s}.bg span:nth-child(4){left:76%;animation-delay:1s}
+.bg span:nth-child(5){left:91%;animation-delay:3s}
+@keyframes up{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+.card{
+  width:min(94%,560px);padding:36px 26px;text-align:center;position:relative;z-index:2;
+  background:rgba(255,255,255,.82);backdrop-filter:blur(14px);
+  border:1px solid rgba(255,255,255,.95);border-radius:30px;
+  box-shadow:0 22px 70px rgba(80,50,100,.18)
+}
+.emoji{font-size:58px;margin-bottom:8px}
+h1{font-size:37px;margin-bottom:8px}
+.sub{color:#75667e;font-size:15px}
+button{
+  border:0;border-radius:999px;padding:14px 24px;margin-top:25px;
+  background:#704cf3;color:white;font-size:16px;font-weight:700;cursor:pointer;
+  box-shadow:0 9px 22px rgba(112,76,243,.25)
+}
+#msg{display:none;text-align:left;margin-top:25px}
+#msg p{font-size:17px;line-height:1.72;margin:12px 0}
+.center{text-align:center}
+.sig{font-weight:800;color:#704cf3}
+.small{font-size:13px!important;color:#8d8095;text-align:center}
+</style>
+</head>
+<body>
+<div class="bg"><span>💗</span><span>🫶</span><span>💖</span><span>🫰</span><span>💕</span></div>
+
+<section class="card">
+  <div class="emoji">🥺💗</div>
+  <h1>Madam Ji Maaf Kar Dijiye 🥺</h1>
+  <div class="sub">Please pehle poora padh lena 😭</div>
+
+  <button id="open" onclick="showMsg()">Tap karke message kholna 💌</button>
+
+  <div id="msg">
+    <p><b>Madam jiii,</b></p>
+
+    <p>
+      Sabse pehle genuinely <b>I'm really, really sorry</b> 🥺
+      Kal jo hua na, woh literally ekdum accidentally hua tha.
+    </p>
+
+    <p>
+      Main pizza kha ke handwash karke aa raha tha aur phone par thoda sa
+      paani chala gaya. Pata nahi kaise ussi time tumhe video call lag gayi 😭
+      Aur phir mummy ji ne dekh liya...
+    </p>
+
+    <p>
+      Mujhe bilkul idea nahi tha ki ek accidental call ki wajah se tumhare
+      ghar par itna bawal ho jayega. Agar mujhe zara sa bhi idea hota,
+      toh obviously main aur careful rehta.
+    </p>
+
+    <p>
+      Mujhe sabse zyada bura is baat ka lag raha hai ki meri ek stupid si
+      accidental mistake ki wajah se <b>tumhe ghar par itna kuch face karna pada.</b>
+      😭
+    </p>
+
+    <p>
+      Main ye explain karke excuse nahi bana raha. Bas itna bolna tha ki
+      <b>meri intention bilkul bhi aapko kisi problem mein daalne ki nahi thi.</b>
+    </p>
+
+    <p>
+      So once again... <b>I'm genuinely sorry, Madam jiii. 🫶</b>
+      Aage se phone ke saath toh extra careful rahunga hi 😭
+    </p>
+
+    <p class="center sig">Gussa ho toh valid hai... par please maaf kar dijiyega 🥺💗</p>
+    <p class="center small">— Shourya</p>
+  </div>
+</section>
+
+<script>
+function showMsg(){
+  document.getElementById("msg").style.display="block";
+  document.getElementById("open").style.display="none";
+}
+</script>
+</body>
+</html>
